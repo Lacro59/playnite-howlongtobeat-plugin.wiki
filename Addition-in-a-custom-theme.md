@@ -35,7 +35,7 @@
 ```
 ![](https://i.imgur.com/Dg3ppSm.jpg)
 
-## Create a custom button what call plugin
+## Create a custom button what open plugin view
 ```
 <Button Name="PART_HltbCustomButton">your custom template here</Button>
 ```
