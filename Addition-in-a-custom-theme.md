@@ -26,13 +26,13 @@
 
 ## Show a progress bar with title
 ```
-<StackPanel Name="PART_hltbProgressBarWithTitle" with="optional" height="optional" />
+<StackPanel Name="PART_hltbProgressBarWithTitle" With="optional" Height="optional" />
 ```
 ![](https://i.imgur.com/zwws5fd.jpg)
 
 ## Show a progress bar
 ```
-<StackPanel Name="PART_hltbProgressBar" with="optional" height="optional" />
+<StackPanel Name="PART_hltbProgressBar" With="optional" Height="optional" />
 ```
 ![](https://i.imgur.com/Dg3ppSm.jpg)
 
