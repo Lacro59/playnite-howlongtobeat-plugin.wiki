@@ -70,6 +70,17 @@
 </StackPanel>
 ```
 
+## Show a button that open plugin view
+```
+<StackPanel Name="PART_HltbButtonWithJustIcon" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/aH8T3Ia.png)
+
+## Create a custom button what open plugin view
+```
+<Button Name="PART_HltbCustomButton">your custom template here</Button>
+```
+
 ## Show a progress bar with title
 ```
 <StackPanel Name="PART_hltbProgressBarWithTitle" With="optional" Height="optional" />
@@ -81,8 +92,3 @@
 <StackPanel Name="PART_hltbProgressBar" With="optional" Height="optional" />
 ```
 ![](https://i.imgur.com/Dg3ppSm.jpg)
-
-## Create a custom button what open plugin view
-```
-<Button Name="PART_HltbCustomButton">your custom template here</Button>
-```
