@@ -32,6 +32,8 @@
             </Style.Triggers>
         </Style>
     </StackPanel.Style>
+
+    <here your custom code or a element predefined with extension>
 </StackPanel>
 ```
 
@@ -48,6 +50,8 @@
             </Style.Triggers>
         </Style>
     </StackPanel.Style>
+
+    <here your custom code or a element predefined with extension>
 </StackPanel>
 ```
 
@@ -67,6 +71,8 @@
             </Style.Triggers>
         </Style>
     </StackPanel.Style>
+
+    <here your custom code or a element predefined with extension>
 </StackPanel>
 ```
 
