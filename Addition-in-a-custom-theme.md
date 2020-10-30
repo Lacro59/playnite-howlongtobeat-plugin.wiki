@@ -1,21 +1,24 @@
 # Differents resources disponible with DynamicResource
-| Name                                | Type          | Default       | Description                            |
-| ----------------------------------- | ------------- | ------------- | -------------------------------------- |
-| Htlb_HasData                        | bool          | false         | if have data                           |
-| Htlb_MainStory                      | long          | 0             |                                        |
-| Htlb_MainStoryFormat                | string        | string.Empty  | ex: 02h 03m (format Playnite)          |
-| Htlb_MainExtra                      | long          | 0             |                                        |
-| Htlb_MainExtraFormat                | string        | string.Empty  | ex: 02h 03m (format Playnite)          |
-| Htlb_Completionist                  | long          | 0             |                                        |
-| Htlb_CompletionistFormat            | string        | string.Empty  | ex: 02h 03m (format Playnite)          |
-| Htlb_Solo                           | long          | 0             |                                        |
-| Htlb_SoloFormat                     | string        | string.Empty  | ex: 02h 03m (format Playnite)          |
-| Htlb_CoOp                           | long          | 0             |                                        |
-| Htlb_CoOpFormat                     | string        | string.Empty  | ex: 02h 03m (format Playnite)          |
-| Htlb_Vs                             | long          | 0             |                                        |
-| Htlb_VsFormat                       | string        | string.Empty  | ex: 02h 03m (format Playnite)          |
-| Htlb_EnableIntegrationInCustomTheme | bool          | false         | if custom theme integration is actived |
-
+| Name                                | Type            | Default       | Description                            |
+| ----------------------------------- | --------------- | ------------- | -------------------------------------- |
+| Htlb_HasData                        | bool            | false         | if have data                           |
+| Htlb_MainStory                      | long            | 0             |                                        |
+| Htlb_MainStoryFormat                | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Htlb_MainExtra                      | long            | 0             |                                        |
+| Htlb_MainExtraFormat                | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Htlb_Completionist                  | long            | 0             |                                        |
+| Htlb_CompletionistFormat            | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Htlb_Solo                           | long            | 0             |                                        |
+| Htlb_SoloFormat                     | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Htlb_CoOp                           | long            | 0             |                                        |
+| Htlb_CoOpFormat                     | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Htlb_Vs                             | long            | 0             |                                        |
+| Htlb_VsFormat                       | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Htlb_EnableIntegrationInCustomTheme | bool            | false         | if custom theme integration is actived |
+| Htlb_ColorFirst                     | SolidColorBrush | DarkCyan      | configured color for ProgressBar       |
+| Htlb_ColorSecond                    | SolidColorBrush | RoyalBlue     | configured color for ProgressBar       |
+| Htlb_ColorThird                     | SolidColorBrush | ForestGreen   | configured color for ProgressBar       |
+ 
 
 # Code integration example with options "Custom theme integration"
 
