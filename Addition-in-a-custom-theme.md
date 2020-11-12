@@ -1,3 +1,5 @@
+In full screen application only the differents resources are available.
+
 # Differents resources disponible with DynamicResource
 | Name                                | Type            | Default       | Description                            |
 | ----------------------------------- | --------------- | ------------- | -------------------------------------- |
