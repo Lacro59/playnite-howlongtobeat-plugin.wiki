@@ -92,12 +92,6 @@ In full screen application only the differents resources are available.
 <Button Name="PART_HltbCustomButton">your custom template here</Button>
 ```
 
-## Show a progress bar with title
-```
-<StackPanel Name="PART_hltbProgressBarWithTitle" With="optional" Height="optional" />
-```
-![](https://i.imgur.com/ZWt3V8l.jpg)
-
 ## Show a progress bar
 ```
 <StackPanel Name="PART_hltbProgressBar" With="optional" Height="optional" />
