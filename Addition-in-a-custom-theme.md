@@ -16,10 +16,15 @@ In full screen application only the differents resources are available.
 | Htlb_CoOpFormat                     | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
 | Htlb_Vs                             | long            | 0             |                                        |
 | Htlb_VsFormat                       | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Htlb_TimeToBeat                     | long            | 0             |                                        |
+| Htlb_TimeToBeatFormat               | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
 | Htlb_EnableIntegrationInCustomTheme | bool            | false         | if custom theme integration is actived |
 | Htlb_ColorFirst                     | SolidColorBrush | DarkCyan      | configured color for ProgressBar       |
 | Htlb_ColorSecond                    | SolidColorBrush | RoyalBlue     | configured color for ProgressBar       |
 | Htlb_ColorThird                     | SolidColorBrush | ForestGreen   | configured color for ProgressBar       |
+| Htlb_ColorFirstMulti                | SolidColorBrush | DarkCyan      | configured color for ProgressBar       |
+| Htlb_ColorSecondMulti               | SolidColorBrush | RoyalBlue     | configured color for ProgressBar       |
+| Htlb_ColorThirdMulti                | SolidColorBrush | ForestGreen   | configured color for ProgressBar       |
  
 
 # Code integration example with options "Custom theme integration"
