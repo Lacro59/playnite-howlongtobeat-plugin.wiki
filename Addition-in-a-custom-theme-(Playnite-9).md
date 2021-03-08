@@ -1,0 +1,88 @@
+You can see a example with [https://github.com/Lacro59/playnite-defaultextend-theme](https://github.com/Lacro59/playnite-defaultextend-theme).
+
+# Differents resources disponible with _[PluginSettings](https://playnite.link/docs/playnite9/tutorials/extensions/customUiIntegration.html#plugin-settings)_
+
+The _SourceName_ for the plugin is **HowLongToBeat**
+
+### Plugin settings
+
+| CustomOption                   | Type                   | Default       | Description                                                 |
+| ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
+| EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.             | 
+| EnableIntegrationViewItem      | bool                   | false         | Parameters to display or not a simple item games list.      | 
+| EnableIntegrationProgressBar   | bool                   | false         | Parameters to display or not the pplugin progress bar.      | 
+| ColorFirst                     | SolidColorBrush        | DarkCyan      | Configured color for ProgressBar.                           |
+| ColorSecond                    | SolidColorBrush        | RoyalBlue     | Configured color for ProgressBar.                           |
+| ColorThird                     | SolidColorBrush        | ForestGreen   | Configured color for ProgressBar.                           |
+| ColorFirstMulti                | SolidColorBrush        | DarkCyan      | Configured color for ProgressBar.                           |
+| ColorSecondMulti               | SolidColorBrush        | RoyalBlue     | Configured color for ProgressBar.                           |
+| ColorThirdMulti                | SolidColorBrush        | ForestGreen   | Configured color for ProgressBar.                           |
+
+### Plugin data for game selected
+
+| CustomOption                   | Type            | Default       | Description                            |
+| ------------------------------ | --------------- | ------------- | -------------------------------------- |
+| HasData                        | bool            | false         | Indicates if the game has data.        |
+| MainStory                      | long            | 0             |                                        |
+| MainStoryFormat                | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| MainExtra                      | long            | 0             |                                        |
+| MainExtraFormat                | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Completionist                  | long            | 0             |                                        |
+| CompletionistFormat            | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Solo                           | long            | 0             |                                        |
+| SoloFormat                     | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| CoOp                           | long            | 0             |                                        |
+| CoOpFormat                     | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| Vs                             | long            | 0             |                                        |
+| VsFormat                       | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| TimeToBeat                     | long            | 0             |                                        |
+| TimeToBeatFormat               | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+
+# Integration of plugin elements with [ContentControl](https://playnite.link/docs/playnite9/tutorials/extensions/customUiIntegration.html#theme-integration)
+
+## Visibility 
+
+### Visibility according to the presence of the plugin
+
+```
+<StackPanel Visibility="{PluginStatus Plugin=<PluginId>, Status=Installed}">
+</StackPanel>
+```
+
+### Visibility depending the element visibility parameter in plugin settings
+
+If the item is not enabled in the plugin settings, it is collapsed.
+
+### Visibility according to the visibility of the element
+
+```
+<StackPanel Visibility="{Binding ElementName=<SourceName>_<ElementName>, Path=Visibility}">
+</StackPanel>
+```
+
+## Plugin elements
+
+### Button (supporting the different options in the plugin settings)
+```
+<ContentControl x:Name="HowLongToBeat_HltbButton" FontSize="optional" />
+```
+![](https://i.imgur.com/PZlfjeb.png)
+
+### Progress bar (supporting the different options in the plugin settings)
+```
+<ContentControl x:Name="HowLongToBeat_HltbProgressBar" />
+```
+Height is managed in plugin settings but you can defined a `MinHeight` and `MaxHeight`.
+![](https://i.imgur.com/j6OfXjW.jpg)
+
+## Custom elements with plugin data
+
+### ViewItem (supporting the different options in the plugin settings)
+```
+<ContentControl x:Name="HowLongToBeat_HltbViewItem" FontSize="Optional" Foreground="Optional" />
+```
+
+### Button (example)
+```
+<Button Name="PART_CustomHowLongToBeatButton">your custom template here</Button>
+```
