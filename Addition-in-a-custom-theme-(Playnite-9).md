@@ -64,13 +64,13 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ### Button (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="HowLongToBeat_HltbButton" FontSize="optional" />
+<ContentControl x:Name="HowLongToBeat_PluginButton" />
 ```
 ![](https://i.imgur.com/PZlfjeb.png)
 
 ### Progress bar (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="HowLongToBeat_HltbProgressBar" />
+<ContentControl x:Name="HowLongToBeat_PluginProgressBar" />
 ```
 Height is managed in plugin settings but you can defined a `MinHeight` and `MaxHeight`.
 ![](https://i.imgur.com/j6OfXjW.jpg)
@@ -79,7 +79,7 @@ Height is managed in plugin settings but you can defined a `MinHeight` and `MaxH
 
 ### ViewItem (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="HowLongToBeat_HltbViewItem" FontSize="Optional" Foreground="Optional" />
+<ContentControl x:Name="HowLongToBeat_PluginViewItem" />
 ```
 
 ### Button (example)
