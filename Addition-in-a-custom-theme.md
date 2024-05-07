@@ -10,7 +10,7 @@ The _SourceName_ for the plugin is **HowLongToBeat**
 | ------------------------------ | ---------------------- | ------------- | ------------------------------------------------------------- |
 | EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.               | 
 | EnableIntegrationViewItem      | bool                   | false         | Parameters to display or not a simple item games list.        | 
-| EnableIntegrationProgressBar   | bool                   | false         | Parameters to display or not the pplugin progress bar.        | 
+| EnableIntegrationProgressBar   | bool                   | false         | Parameters to display or not the plugin progress bar.        | 
 | ColorFirst                     | SolidColorBrush        | DarkCyan      | Configured color for ProgressBar.                             |
 | ColorSecond                    | SolidColorBrush        | RoyalBlue     | Configured color for ProgressBar.                             |
 | ColorThird                     | SolidColorBrush        | ForestGreen   | Configured color for ProgressBar.                             |
