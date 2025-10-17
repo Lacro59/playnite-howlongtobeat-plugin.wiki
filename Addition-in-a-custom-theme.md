@@ -20,23 +20,24 @@ The _SourceName_ for the plugin is **HowLongToBeat**
 
 ### Plugin data for game selected
 
-| CustomOption                   | Type            | Default       | Description                            |
-| ------------------------------ | --------------- | ------------- | -------------------------------------- |
-| HasData                        | bool            | false         | Indicates if the game has data.        |
-| MainStory                      | long            | 0             |                                        |
-| MainStoryFormat                | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
-| MainExtra                      | long            | 0             |                                        |
-| MainExtraFormat                | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
-| Completionist                  | long            | 0             |                                        |
-| CompletionistFormat            | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
-| Solo                           | long            | 0             |                                        |
-| SoloFormat                     | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
-| CoOp                           | long            | 0             |                                        |
-| CoOpFormat                     | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
-| Vs                             | long            | 0             |                                        |
-| VsFormat                       | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
-| TimeToBeat                     | long            | 0             |                                        |
-| TimeToBeatFormat               | string          | string.Empty  | ex: 02h 03m (format Playnite)          |
+| CustomOption                   | Type            | Default       | Description                                         |
+| ------------------------------ | --------------- | ------------- | --------------------------------------------------- |
+| HasData                        | bool            | false         | Indicates if the game has data.                     |
+| HasDataEmpty                   | bool            | true          | Indicates if the game has data without data.        |
+| MainStory                      | long            | 0             |                                                     |
+| MainStoryFormat                | string          | string.Empty  | ex: 02h 03m (format Playnite)                       |
+| MainExtra                      | long            | 0             |                                                     |
+| MainExtraFormat                | string          | string.Empty  | ex: 02h 03m (format Playnite)                       |
+| Completionist                  | long            | 0             |                                                     |
+| CompletionistFormat            | string          | string.Empty  | ex: 02h 03m (format Playnite)                       |
+| Solo                           | long            | 0             |                                                     |
+| SoloFormat                     | string          | string.Empty  | ex: 02h 03m (format Playnite)                       |
+| CoOp                           | long            | 0             |                                                     |
+| CoOpFormat                     | string          | string.Empty  | ex: 02h 03m (format Playnite)                       |
+| Vs                             | long            | 0             |                                                     |
+| VsFormat                       | string          | string.Empty  | ex: 02h 03m (format Playnite)                       |
+| TimeToBeat                     | long            | 0             |                                                     |
+| TimeToBeatFormat               | string          | string.Empty  | ex: 02h 03m (format Playnite)                       |
 
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/devel/tutorials/extensions/customUiIntegration.html#theme-integration)
 
