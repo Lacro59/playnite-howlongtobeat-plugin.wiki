@@ -6,17 +6,23 @@ The _SourceName_ for the plugin is **HowLongToBeat**
 
 ### Plugin settings
 
-| CustomOption                   | Type                   | Default       | Description                                                   |
-| ------------------------------ | ---------------------- | ------------- | ------------------------------------------------------------- |
-| EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.               | 
-| EnableIntegrationViewItem      | bool                   | false         | Parameters to display or not a simple item games list.        | 
-| EnableIntegrationProgressBar   | bool                   | false         | Parameters to display or not the plugin progress bar.        | 
-| ColorFirst                     | SolidColorBrush        | DarkCyan      | Configured color for ProgressBar.                             |
-| ColorSecond                    | SolidColorBrush        | RoyalBlue     | Configured color for ProgressBar.                             |
-| ColorThird                     | SolidColorBrush        | ForestGreen   | Configured color for ProgressBar.                             |
-| ColorFirstMulti                | SolidColorBrush        | DarkCyan      | Configured color for ProgressBar.                             |
-| ColorSecondMulti               | SolidColorBrush        | RoyalBlue     | Configured color for ProgressBar.                             |
-| ColorThirdMulti                | SolidColorBrush        | ForestGreen   | Configured color for ProgressBar.                             |
+| CustomOption                   | Type                   | Default       | Description                                                                 |
+| ------------------------------ | ---------------------- | ------------- | --------------------------------------------------------------------------- |
+| EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.                             |
+| EnableIntegrationViewItem      | bool                   | false         | Parameters to display or not a simple item games list.                      |
+| EnableIntegrationProgressBar   | bool                   | false         | Parameters to display or not the plugin progress bar.                       |
+| ShowMainTime                   | bool                   | true          | Show Main Story time (Appearance). Use for theme Visibility with `*Format`. |
+| ShowExtraTime                  | bool                   | true          | Show Main Extra time (Appearance). Use for theme Visibility with `*Format`. |
+| ShowCompletionistTime          | bool                   | true          | Show Completionist time (Appearance). Use for theme Visibility with `*Format`. |
+| ShowSoloTime                   | bool                   | true          | Show Solo time (Appearance). Use for theme Visibility with `*Format`.       |
+| ShowCoOpTime                   | bool                   | true          | Show Co-Op time (Appearance). Use for theme Visibility with `*Format`.      |
+| ShowVsTime                     | bool                   | true          | Show Vs time (Appearance). Use for theme Visibility with `*Format`.         |
+| ColorFirst                     | SolidColorBrush        | DarkCyan      | Configured color for ProgressBar.                                           |
+| ColorSecond                    | SolidColorBrush        | RoyalBlue     | Configured color for ProgressBar.                                           |
+| ColorThird                     | SolidColorBrush        | ForestGreen   | Configured color for ProgressBar.                                           |
+| ColorFirstMulti                | SolidColorBrush        | DarkCyan      | Configured color for ProgressBar.                                           |
+| ColorSecondMulti               | SolidColorBrush        | RoyalBlue     | Configured color for ProgressBar.                                           |
+| ColorThirdMulti                | SolidColorBrush        | ForestGreen   | Configured color for ProgressBar.                                           |
 
 ### Plugin data for game selected
 
@@ -53,6 +59,21 @@ The _SourceName_ for the plugin is **HowLongToBeat**
 ### Visibility depending the element visibility parameter in plugin settings
 
 If the item is not enabled in the plugin settings, it is collapsed.
+
+```
+Visibility="{PluginSettings Plugin=HowLongToBeat, Path=EnableIntegrationButton, FallbackValue=Collapsed, Converter={StaticResource BooleanToVisibilityConverter}}"
+```
+
+### Visibility of time categories (Main / Extra / Completionist / Solo / Co-Op / Vs)
+
+When a theme binds formatted times (`MainStoryFormat`, `MainExtraFormat`, `CompletionistFormat`, `SoloFormat`, `CoOpFormat`, `VsFormat`), also bind **Visibility** to the matching Appearance flag (`ShowMainTime`, `ShowExtraTime`, `ShowCompletionistTime`, `ShowSoloTime`, `ShowCoOpTime`, `ShowVsTime`). Otherwise the cells stay visible even when the user unticks those options in plugin settings.
+
+```
+<TextBlock Text="{PluginSettings Plugin=HowLongToBeat, Path=MainExtraFormat, FallbackValue='-'}"
+           Visibility="{PluginSettings Plugin=HowLongToBeat, Path=ShowExtraTime, FallbackValue=Collapsed, Converter={StaticResource BooleanToVisibilityConverter}}" />
+```
+
+Same pattern for the other categories (`ShowMainTime` ↔ `MainStoryFormat`, `ShowCompletionistTime` ↔ `CompletionistFormat`, `ShowSoloTime` ↔ `SoloFormat`, `ShowCoOpTime` ↔ `CoOpFormat`, `ShowVsTime` ↔ `VsFormat`).
 
 ### Visibility according to the visibility of the element
 
